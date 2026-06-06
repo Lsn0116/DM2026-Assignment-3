@@ -146,11 +146,3 @@ The final selected model is implemented in:
 ```text
 train_resnet1d_fusion_3seed.py
 ```
-
-The script:
-
-```text
-train_resnet1d_fusion_tab64_full3seed.py
-```
-
-was used only for the full-data retraining ablation experiment and was not selected as the final model.
